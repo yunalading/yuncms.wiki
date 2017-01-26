@@ -1,1 +1,1 @@
-<h1><a href="http://www.yunalading.com/" title="YunCMS 官网"><img width="500" src="https://github.com/yunalading/yuncms/docs/images/logo.png" alt="YunCMS Logo"/></a></h1>
+<h1><a href="http://www.yunalading.com/" title="YunCMS 官网"><img width="500" src="https://github.com/yunalading/yuncms/raw/master/docs/images/logo.png" alt="YunCMS Logo"/></a></h1>
